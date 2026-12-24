@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>문재연형님을 위한 오사카 바 가이드</title>
+<meta name="description" content="오사카 요도야바시 · 기타신지 · 도톤보리·난바 바·칵테일 17곳과 토킹바 7곳, 총 24곳의 실제 영업시간·휴무일·가격대·차지·구글맵 링크.">
+<meta name="theme-color" content="#0a101b">
+<meta property="og:title" content="문재연형님을 위한 오사카 바 가이드">
+<meta property="og:description" content="요도야바시 · 기타신지 · 도톤보리·난바 — 바·칵테일 17곳, 토킹바 7곳. 영업시간·휴무일·가격대·차지·구글맵 링크까지 한 번에.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23e7b95a'/%3E%3Ctext x='32' y='43' font-size='34' text-anchor='middle' font-family='serif' fill='%231a1204'%3E🍸%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" aria-label="상단 메뉴">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">🍸</span><span>OSAKA <b>BAR GUIDE</b></span></a>
+    <div class="nav-links">
+      <a class="nav-anchor" href="#places">바 목록</a>
+      <a class="nav-anchor" href="#courses">추천 코스</a>
+      <a class="nav-anchor" href="#tips">실용 팁</a>
+      <a class="nav-anchor" href="https://osaka-local-guide.vercel.app/" target="_blank" rel="noopener noreferrer">전체 가이드 ↗</a>
+      <a class="nav-fav" href="#places" id="nav-fav" aria-label="찜한 곳만 보기">♥ <span class="cnt" id="nav-fav-count">0</span></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<header class="hero" id="top">
+  <div class="hero-bg"><img src="img/bar-seven.jpg" alt="오사카 난바의 재즈·LP 바" fetchpriority="high"></div>
+  <div class="wrap hero-inner">
+    <span class="kicker">OSAKA BAR GUIDE · 2026 WINTER</span>
+    <h1><span class="l1">문재연형님을 위한</span><span class="l2">오사카 바 가이드</span></h1>
+    <p class="hero-sub">요도야바시 · 기타신지 · 도톤보리·난바 바 · 칵테일 · 토킹바 <b style="color:var(--gold-2)">24곳</b></p>
+    <p class="hero-desc">바·칵테일 17곳과 한국어 토킹바 7곳만 따로 모았어요. 실제 영업시간·휴무일·가격대·차지·구글맵 링크까지 한눈에 보이게 정리했습니다. 카드를 누르면 구글맵으로 바로 연결돼요.</p>
+    <div class="hero-stats">
+      <span class="stat"><b>24</b>곳 검증</span>
+      <span class="stat"><b>3</b>개 권역</span>
+      <span class="stat">바·칵테일 <b>17</b> · 토킹바 <b>7</b></span>
+      <span class="stat">새벽 영업 <b>17</b>곳</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#places">바 목록 보기 ↓</a>
+      <a class="btn btn-ghost" href="#courses">추천 코스 보기</a>
+      <a class="btn btn-ghost" href="https://osaka-local-guide.vercel.app/" target="_blank" rel="noopener noreferrer">전체 가이드(맛집·볼거리) ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===== PLACES ===== -->
+<section class="section" id="places">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">01 — BARS &amp; TALKING BARS</span>
+      <h2>바 · 칵테일 17곳 · 토킹바 7곳</h2>
+      <p>권역·유형·분위기·시간대·키워드로 골라 보세요. 카드마다 <b>오픈 시간 / 영업시간 / 휴무일 / 가격대 / 차지</b>가 접히지 않고 그대로 보입니다.</p>
+    </div>
+  </div>
+
+  <div class="filter-shell" role="search" aria-label="바 필터">
+    <div class="wrap">
+      <div class="filter-top">
+        <label class="search" for="search-input">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <input id="search-input" type="search" placeholder="분위기·이름·지역 검색 (재즈, 위스키, 한국어, 칵테일…)" autocomplete="off" enterkeyhint="search">
+          <button class="search-clear" type="button" aria-label="검색어 지우기">×</button>
+        </label>
+        <button class="fav-toggle" id="fav-toggle" type="button" aria-pressed="false">♥ <span class="lbl">찜만 보기 (0)</span></button>
+      </div>
+
+      <div class="filter-rows">
+        <div class="chip-row" role="group" aria-label="권역 필터">
+          <span class="chip-label">권역</span>
+          <button class="chip" type="button" data-group="district" data-value="all" aria-pressed="true">전체</button>
+          <button class="chip" type="button" data-group="district" data-value="yodoyabashi" aria-pressed="false">요도야바시</button>
+          <button class="chip" type="button" data-group="district" data-value="kitashinchi" aria-pressed="false">기타신지</button>
+          <button class="chip" type="button" data-group="district" data-value="namba" aria-pressed="false">도톤보리·난바</button>
+        </div>
+        <div class="chip-row" role="group" aria-label="유형 필터">
+          <span class="chip-label">유형</span>
+          <button class="chip" type="button" data-group="cat" data-value="all" aria-pressed="true">전체</button>
+          <button class="chip" type="button" data-group="cat" data-value="bar" aria-pressed="false">바 · 칵테일</button>
+          <button class="chip" type="button" data-group="cat" data-value="talking" aria-pressed="false">토킹바</button>
+        </div>
+        <div class="chip-row" role="group" aria-label="분위기·특징 필터">
+          <span class="chip-label">분위기</span>
+          <button class="chip" type="button" data-group="mood" data-value="all" aria-pressed="true">전체</button>
+          <button class="chip" type="button" data-group="mood" data-value="early" aria-pressed="false">일찍 오픈(16~19시)</button>
+          <button class="chip" type="button" data-group="mood" data-value="jazz" aria-pressed="false">재즈·LP</button>
+          <button class="chip" type="button" data-group="mood" data-value="whisky" aria-pressed="false">위스키</button>
+          <button class="chip" type="button" data-group="mood" data-value="karaoke" aria-pressed="false">노래방·다트</button>
+          <button class="chip" type="button" data-group="mood" data-value="korean" aria-pressed="false">한국어 가능</button>
+          <button class="chip" type="button" data-group="mood" data-value="girls" aria-pressed="false">걸즈바</button>
+          <button class="chip" type="button" data-group="mood" data-value="mystic" aria-pressed="false">점술·이색</button>
+        </div>
+        <div class="chip-row" role="group" aria-label="시간대 필터">
+          <span class="chip-label">시간</span>
+          <button class="chip" type="button" data-group="time" data-value="all" aria-pressed="true">전체</button>
+          <button class="chip" type="button" data-group="time" data-value="early" aria-pressed="false">이른 저녁(16~19시)</button>
+          <button class="chip" type="button" data-group="time" data-value="night" aria-pressed="false">밤 · 심야(20시+)</button>
+          <button class="chip" type="button" data-group="time" data-value="late" aria-pressed="false">새벽 영업</button>
+        </div>
+      </div>
+
+      <div class="filter-meta">
+        <span class="result-count" id="result-count"><b>24</b>곳 표시 중 · 전체 24곳</span>
+        <button class="reset-btn" id="reset-btn" type="button" hidden>필터 초기화</button>
+      </div>
+
+      <div class="yearend-strip">
+        <span class="ico">⚠️</span>
+        <span><b>연말 임시 휴무 주의</b> — 12월 31일~1월 1일 전후로 임시 휴무·단축 영업이 있을 수 있어요. 각 카드의 <b>휴무일</b>과 <b>연말 안내</b>를 보고, 방문 전 구글맵에서 한 번 더 확인하세요.</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="legend">
+      <span>★ 구글 평점·리뷰 수: 2026-12-24 Google Maps 조회 기준</span>
+      <span>가격대: ₩ 저렴 · ₩₩ 보통 · ₩₩₩ 높은 편 · ₩₩₩₩ 고급 (구글 가격대)</span>
+      <span>💡 카드 오른쪽 위 ♡로 찜하면 이 기기에 저장됩니다</span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty">
+      조건에 맞는 곳이 없어요.<br>필터를 바꾸거나 검색어를 지워 보세요.
+      <br><button class="btn btn-gold" type="button" id="empty-reset">필터 초기화</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== COURSES ===== -->
+<section class="section" id="courses">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">02 — BAR HOPPING COURSES</span>
+      <h2>바 호핑 추천 코스 3가지</h2>
+      <p>시간대에 맞춰 골라 쓰는 바 전용 코스예요. 각 단계의 <b>카드에서 보기</b>를 누르면 아래 장소 카드로 바로 넘어갑니다. 식사는 전체 가이드의 맛집 13곳을 참고하세요.</p>
+    </div>
+    <div class="course-tabs" role="tablist" aria-label="추천 코스" id="course-tabs"></div>
+    <div id="course-panels"></div>
+  </div>
+</section>
+
+<!-- ===== TIPS ===== -->
+<section class="section" id="tips">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">03 — GOOD TO KNOW</span>
+      <h2>실용 팁</h2>
+      <p>바 가기 전에 알면 좋은 것들만 짧게.</p>
+    </div>
+    <div class="tips-grid">
+      <article class="tip warn">
+        <span class="ico">⚠️</span>
+        <div><h3>연말(12월 말~1월 초) 임시 휴무 주의</h3><p>바도 <b>12/31~1/1</b> 전후로 임시 휴무나 단축 영업이 있을 수 있어요. 방문 전 구글맵·인스타·전화로 확인하세요. 키타신치 점술 바 momo는 <b>12/28~30 영업, 1/4부터 정상영업</b>(공지)이에요.</p></div>
+      </article>
+      <article class="tip">
+        <span class="ico">🌙</span>
+        <div><h3>한국어 토킹바는 20:00~22:00 오픈 — 대부분 21:00</h3><p>히가시신사이바시의 <b>HEAVEN · MOON · SARANG</b>은 모두 매일 <b>21:00~05:00</b>, 예약 불필요. <b>Bar B · CLASS · barcode</b>는 20:00 오픈, <b>Queen</b>은 22:00 오픈이에요. 새벽 영업은 Bar B(06:00까지), barcode(<b>08:00까지</b>), HEAVEN·MOON·SARANG·CLASS·Queen(05:00까지)으로 이어집니다.</p></div>
+      </article>
+      <article class="tip">
+        <span class="ico">🍸</span>
+        <div><h3>자리세(테이블 차지) 참고</h3><p>기타신지·도지마 쪽 바는 <b>테이블 차지·서비스료</b>가 붙는 곳이 있어요. 예: 北新地 ORANGE 카운터 차지 ¥1,000·플로어 ¥800·0시 이후 10% 할증. Cocktail Machine은 칵테일 ¥380 + 자리세 약 ¥330~350. 카라오케 바 noomo는 차지 ¥700(평일)~800. Bar B는 1인 ¥4,000~5,000대(리뷰 기준). 입장 시 확인하고 현금도 조금 챙기세요.</p></div>
+      </article>
+      <article class="tip">
+        <span class="ico">🕐</span>
+        <div><h3>시간대 필터는 “그 시간에 문 연 곳”</h3><p><b>이른 저녁</b>은 17:30~18:30, <b>밤·심야</b>는 20:30~22:30 기준으로 그 시간에 문이 열려 있는지를 봐요. <b>새벽 영업</b>은 24시 이후까지 여는 17곳이에요. 카드의 <b>오픈</b> 표시와 <b>영업시간</b>을 함께 보세요.</p></div>
+      </article>
+      <article class="tip">
+        <span class="ico">🎷</span>
+        <div><h3>이른 저녁에 문 여는 바</h3><p>15~16시: <b>auns(15:00) · 바 세븐(16:00) · Bar UK(16:00)</b>. 17시: Cocktail Machine · Bar KADOM · Whisky Bar Parkmore. 17:30: Bar Savoy. 18시: Bar Sou · Crescent · Craftman · Fairy Namba. 19시: 北新地 ORANGE · Live Jazz &amp; Bar Proust. 낮부터는 7up bar &amp; cafe(11:00)와 40 Sky Bar(11:00)도 열어요.</p></div>
+      </article>
+      <article class="tip">
+        <span class="ico">🧭</span>
+        <div><h3>권역 이동 &amp; 전체 가이드</h3><p>요도야바시 ↔ 기타신지(도지마)는 도보권, 난바·도톤보리는 지하철 2~3정거장. 맛집 13곳·가볼 만한 곳 8곳은 <a href="https://osaka-local-guide.vercel.app/" target="_blank" rel="noopener noreferrer" style="color:var(--gold-2);text-decoration:underline">전체 가이드 ↗</a>에서 확인하세요.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AREA ===== -->
+<section class="section" id="maps">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">04 — AREAS</span>
+      <h2>권역별로 보기</h2>
+      <p>권역을 누르면 그 동네 바만 추려 보여주고, 구글맵으로 바로 열 수도 있어요.</p>
+    </div>
+    <div class="district-grid" id="district-grid"></div>
+    <p class="map-note">지도 링크는 Google Maps 검색으로 열립니다. 각 바 카드의 <b>구글맵 열기 ↗</b> 버튼은 해당 장소의 Google Maps 페이지로 연결돼요.</p>
+    <div class="map-links">
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=%E6%B7%80%E5%B1%8B%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA" target="_blank" rel="noopener noreferrer">요도야바시역 지도 ↗</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8C%97%E6%96%B0%E5%9C%B0%E9%A7%85%20%E5%A4%A7%E9%98%AA" target="_blank" rel="noopener noreferrer">기타신지역 지도 ↗</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=%E9%81%93%E9%A0%93%E5%A0%80%20%E5%A4%A7%E9%98%AA" target="_blank" rel="noopener noreferrer">도톤보리 지도 ↗</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BF%83%E6%96%8E%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA" target="_blank" rel="noopener noreferrer">신사이바시역 지도 ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="f-title">문재연형님을 위한 오사카 바 가이드</p>
+    <p>영업시간·휴무일·평점·가격대는 2026년 12월 24일 Google Maps 조회 기준이며, 매장 사정에 따라 바뀔 수 있습니다. 연말 임시 휴무는 방문 전 꼭 확인하세요.</p>
+    <p>사진: Google Maps 장소 사진. 가격·차지 정보 중 “공식”·금액이 적힌 곳은 매장 공식 안내 또는 Google 리뷰에서 확인한 값이고, 나머지는 현장 확인이 필요합니다.</p>
+    <p>전체 오사카 가이드(맛집·볼거리 포함 45곳): <a href="https://osaka-local-guide.vercel.app/" target="_blank" rel="noopener noreferrer">osaka-local-guide.vercel.app ↗</a> · <a href="#top">맨 위로 ↑</a></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
